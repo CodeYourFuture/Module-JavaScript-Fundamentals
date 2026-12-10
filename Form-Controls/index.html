@@ -1,27 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>My form exercise</title>
-    <meta name="description" content="" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-  </head>
-  <body>
-    <header>
-      <h1>Product Pick</h1>
-    </header>
-    <main>
-      <form>
-        <!-- write your html here-->
-        <!-- 
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>My form exercise</title>
+  <meta name="description" content="" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    form div {
+      margin-bottom: 16px;
+    }
+
+    input,
+    select,
+    button {
+      padding: 8px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Product Pick</h1>
+  </header>
+  <main>
+    <form>
+      <!-- write your html here--> <!-- 
+    1. Customer's name (required, at least 2 non-space characters)
+    2. Customer's email (required, valid email)
+    3. T-shirt colour (required, 3 options)
+    4. T-shirt size (required, 6 options: XS, S, M, L, XL, XXL)
+  
+  -->
+      <!-- 
           try writing out the requirements first as comments
         this will also help you fill in your PR message later-->
-      </form>
-    </main>
-    <footer>
-      <!-- change to your name-->
-      <p>By HOMEWORK SOLUTION</p>
-    </footer>
-  </body>
+      <div>
+        <label for="name">name: </label>
+
+        <input type="text" id="name" name="name" required pattern=".*\S.*\S.*" />
+      </div>
+      <div>
+        <label for="Email">email:
+        </label>
+        <input type="Email" id="Email" name="Email" required />
+
+      </div>
+
+      <div>
+        <label for="colour">Colour:</label>
+        <select id="colour" name="colour" required>
+          <option value="">--Please choose a colour--</option>
+          <option value="black">Black</option>
+          <option value="white">White</option>
+          <option value="blue">Blue</option>
+        </select>
+      </div>
+      <div> <label for="size">Size:</label>
+        <select id="size" name="size" required>
+          <option value="">--Please choose a size--</option>
+          <option value="extra small">xs</option>
+          <option value="small">s</option>
+          <option value="medium">m</option>
+          <option value="large">l</option>
+          <option value="extra large">xl</option>
+          <option value="double extra large">xxl</option>
+        </select>
+      </div>
+      <div>
+        <button type="submit">Order T-Shirt</button>
+      </div>
+
+
+    </form>
+  </main>
+  <footer>
+    <!-- change to your name-->
+    <p>Bissirat</p>
+  </footer>
+</body>
+
 </html>
